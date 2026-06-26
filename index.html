@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohanavel V | Information Technology Portfolio</title>
+    <meta name="description" content="Portfolio of Mohanavel V, a passionate Information Technology student specializing in Data Structures, Algorithms, Web Development, and MySQL. View projects, skills, and learning journey.">
+    <meta name="keywords" content="Mohanavel V, Information Technology, Problem Solver, Web Developer, Java Developer, Full Stack, Software Engineer Portfolio">
+    <meta name="author" content="Mohanavel V">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohanavel V | Information Technology Portfolio">
+    <meta property="og:description" content="Passionate Information Technology student and avid Problem Solver specializing in Data Structures, Web Development, and MySQL. Check out my work.">
+    <meta property="og:image" content="assets/profile.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Background Grid & Glow Effects -->
+    <div class="bg-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="gradient-text">Mohanavel V</span><span class="dot">.</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="mobile-toggle" id="mobile-menu-btn">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav-drawer">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#achievements" class="mobile-link">Achievements</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-image-wrapper reveal-fade">
+                    <div class="image-border-glow">
+                        <img src="assets/profile.jpg" alt="Mohanavel V Avatar" class="profile-img">
+                    </div>
+                </div>
+                
+                <div class="hero-content reveal-fade delay-1">
+                    <span class="badge-welcome">Welcome to my Space</span>
+                    <h1 class="hero-heading">Hi, I'm <span class="gradient-text">Mohanavel V</span></h1>
+                    
+                    <!-- Dynamic Typing Container -->
+                    <div class="typing-container">
+                        <span class="typing-text"></span>
+                        <span class="typed-cursor">|</span>
+                    </div>
+
+                    <p class="hero-description">
+                        Passionate Information Technology student and avid Problem Solver with strong skills in Data Structures, Algorithms, Web Development, Java, and MySQL. I enjoy tackling complex challenges on platforms like LeetCode and building modern web applications.
+                    </p>
+                    
+                    <div class="hero-ctas">
+                        <a href="assets/Mohanavel_V_Resume.pdf" download="Mohanavel_V_Resume.pdf" class="btn btn-primary btn-glow" id="download-resume-btn">
+                            <i class="fa-solid fa-arrow-down-to-line"></i> Download Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Contact Me <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/MOHANAVEL14" target="_blank" aria-label="GitHub" class="social-icon">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mohanavelvijayakumar/" target="_blank" aria-label="LinkedIn" class="social-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:mohanavel1436@gmail.com" aria-label="Email" class="social-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="https://leetcode.com" target="_blank" aria-label="LeetCode" class="social-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-bio reveal-fade">
+                        <h3 class="bio-subtitle">My Story</h3>
+                        <p class="bio-paragraph">
+                            I am an Information Technology student with a deep fascination for backend development, mobile platforms, and system architecture. Over the course of my studies, I have focused on translating logical puzzles into robust applications, particularly utilizing the Java ecosystem.
+                        </p>
+                        <p class="bio-paragraph">
+                            What excites me most about engineering is the process of design—structuring databases, building APIs, and creating user-focused interfaces that run flawlessly. I am constantly refining my skills, seeking out hard coding challenges, and keeping pace with industry standards.
+                        </p>
+                        
+                        <!-- Timeline of learning journey -->
+                        <h3 class="bio-subtitle timeline-title">Learning Journey</h3>
+                        <div class="journey-timeline">
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content">
+                                    <span class="journey-date">2023 - Present</span>
+                                    <h4>Advanced Frameworks & App Development</h4>
+                                    <p>Deep dive into Data Structures, Algorithms, full-stack Web Development, and relational databases (MySQL).</p>
+                                </div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content">
+                                    <span class="journey-date">2022 - 2023</span>
+                                    <h4>OOPs Concepts & Web Technologies</h4>
+                                    <p>Mastering Object-Oriented Programming principles in Java/C++ and understanding the core mechanics of HTML, CSS, JavaScript, and databases.</p>
+                                </div>
+                            </div>
+                            <div class="journey-item">
+                                <div class="journey-dot"></div>
+                                <div class="journey-content">
+                                    <span class="journey-date">2021 - 2022</span>
+                                    <h4>Programming Foundations</h4>
+                                    <p>Began my IT journey focusing on foundational topics like Algorithms, Data Structures, and basic coding paradigms using C and Java.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-container">
+                        <!-- Stats Grid -->
+                        <div class="stats-grid">
+                            <div class="stat-card glass-card reveal-fade">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fa-solid fa-laptop-code"></i>
+                                </div>
+                                <div class="stat-number" data-target="10">0</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-card glass-card reveal-fade delay-1">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+                                <div class="stat-number" data-target="300">0</div>
+                                <div class="stat-label">Coding Problems</div>
+                            </div>
+                            <div class="stat-card glass-card reveal-fade delay-2">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fa-solid fa-gears"></i>
+                                </div>
+                                <div class="stat-number" data-target="5">0</div>
+                                <div class="stat-label">Core Technologies</div>
+                            </div>
+                            <div class="stat-card glass-card reveal-fade delay-3">
+                                <div class="stat-icon-wrapper">
+                                    <i class="fa-solid fa-heart-pulse"></i>
+                                </div>
+                                <div class="stat-number-percent" data-target="100">0</div>
+                                <div class="stat-label">Passion for Learning</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-subtitle">What I am good at</span>
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skill-category glass-card reveal-fade">
+                        <h3 class="skill-category-title"><i class="fa-solid fa-code"></i> Programming</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Java</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C++</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 70%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-category glass-card reveal-fade delay-1">
+                        <h3 class="skill-category-title"><i class="fa-solid fa-display"></i> Frontend</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>CSS</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Bootstrap</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-category glass-card reveal-fade delay-2">
+                        <h3 class="skill-category-title"><i class="fa-solid fa-brain"></i> Problem Solving & Backend</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Problem Solving (LeetCode)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Data Structures & Algorithms</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & IDEs -->
+                    <div class="skill-category glass-card reveal-fade delay-3">
+                        <h3 class="skill-category-title"><i class="fa-solid fa-screwdriver-wrench"></i> Tools</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git & GitHub</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Postman & API Testing</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>IntelliJ IDEA & VS Code</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--percent: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-subtitle">Selected portfolio projects</span>
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card reveal-fade">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project1.png" alt="Eventz Hub Mockup" class="project-img">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/mohanavel14/Eventz-Hub" target="_blank" class="project-icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                    <a href="https://mohanavel14.github.io/Eventz-Hub/index.html" target="_blank" class="project-icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="badge">HTML5</span>
+                                <span class="badge">CSS3</span>
+                                <span class="badge">JavaScript</span>
+                                <span class="badge">Web Dev</span>
+                            </div>
+                            <h3 class="project-title">Eventz Hub</h3>
+                            <p class="project-description">
+                                A dynamic and responsive event management web application for discovering, browsing, and managing events. Built with modern web technologies and a clean UI.
+                            </p>
+                            <div class="project-card-footer">
+                                <a href="https://github.com/mohanavel14/Eventz-Hub" target="_blank" class="btn-text">
+                                    GitHub <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card reveal-fade delay-1">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project2.png" alt="Secure Personal Diary Mockup" class="project-img">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="project-icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="badge">Java</span>
+                                <span class="badge">MySQL</span>
+                            </div>
+                            <h3 class="project-title">Secure Personal Diary</h3>
+                            <p class="project-description">
+                                A secure daily entry web application implementing session-based authentication and secure database encryption for protecting private notes and markdown logs.
+                            </p>
+                            <div class="project-card-footer">
+                                <a href="https://github.com" target="_blank" class="btn-text">
+                                    GitHub <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card reveal-fade delay-2">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project3.png" alt="Banking Management System Mockup" class="project-img">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="project-icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="badge">Java</span>
+                                <span class="badge">MySQL</span>
+                            </div>
+                            <h3 class="project-title">Banking Management System</h3>
+                            <p class="project-description">
+                                A console-based and database-integrated application featuring account generation, transfers, deposits, history audits, and validation checks.
+                            </p>
+                            <div class="project-card-footer">
+                                <a href="https://github.com" target="_blank" class="btn-text">
+                                    GitHub <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card glass-card reveal-fade">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project4.png" alt="LeetCode Solutions Repository" class="project-img">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" class="project-icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                                    <a href="#" class="project-icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="badge">Problem Solving</span>
+                                <span class="badge">Algorithms</span>
+                                <span class="badge">Data Structures</span>
+                            </div>
+                            <h3 class="project-title">LeetCode Solutions Hub</h3>
+                            <p class="project-description">
+                                A comprehensive collection of optimized solutions to 300+ LeetCode problems, categorized by data structures and algorithmic patterns, focusing on time and space complexity efficiency.
+                            </p>
+                            <div class="project-card-footer">
+                                <a href="https://github.com" target="_blank" class="btn-text">
+                                    GitHub <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card glass-card reveal-fade delay-1">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project5.png" alt="Event Venue Network Mockup" class="project-img">
+                            <div class="project-hover-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-icon-link" aria-label="More Info"><i class="fa-solid fa-info"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="badge">Cisco Packet Tracer</span>
+                                <span class="badge">Networking</span>
+                            </div>
+                            <h3 class="project-title">Event Venue Network</h3>
+                            <p class="project-description">
+                                Network topology simulation and blueprint plan for large-scale conferences, implementing custom VLAN segments, robust subnets, DHCP routing, and security ACL boundaries.
+                            </p>
+                            <div class="project-card-footer">
+                                <span class="badge badge-tech">Simulation</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-subtitle">Academic Credentials</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="education-timeline">
+                    <!-- Timeline Line -->
+                    <div class="timeline-line"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="education-card-wrapper reveal-fade">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="education-card glass-card">
+                            <span class="edu-date"><i class="fa-regular fa-calendar-days"></i> 2021 - 2025</span>
+                            <h3 class="edu-degree">Bachelor of Technology (B.Tech)</h3>
+                            <span class="edu-field">Information Technology</span>
+                            <p class="edu-desc">Focusing on Algorithms, Data Structures, Software Engineering, Object-Oriented System Design, Database Systems, Web Technologies, and Advanced Mobile Application Frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-subtitle">Milestones & Recognition</span>
+                    <h2 class="section-title">Achievements</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card glass-card reveal-fade">
+                        <div class="achievement-icon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <h3>Hackathon Participant</h3>
+                        <p>Developed full-stack web and mobile apps under tight timelines. Explored creative problem solving and active team leadership.</p>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card glass-card reveal-fade delay-1">
+                        <div class="achievement-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Java Portfolio</h3>
+                        <p>Built robust OOP designs, console games, and multithreaded systems, establishing solid fundamentals in the Java language ecosystem.</p>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="achievement-card glass-card reveal-fade delay-2">
+                        <div class="achievement-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Built responsive, accessible, and high-performance user interfaces using modern HTML, CSS, and JavaScript methodologies.</p>
+                    </div>
+
+                    <!-- Achievement 4 -->
+                    <div class="achievement-card glass-card reveal-fade">
+                        <div class="achievement-icon">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>Database Management</h3>
+                        <p>Designed structured relational schemas, optimized complex queries, and maintained robust data pipelines using MySQL.</p>
+                    </div>
+
+                    <!-- Achievement 5 -->
+                    <div class="achievement-card glass-card reveal-fade delay-1">
+                        <div class="achievement-icon">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3>LeetCode Problem Solver</h3>
+                        <p>Completed 300+ algorithms and structures challenges on platforms like LeetCode and HackerRank, training analytical and optimization logic.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-fade">
+                    <span class="section-subtitle">Get in touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Details -->
+                    <div class="contact-info reveal-fade">
+                        <h3 class="info-title">Let's Connect</h3>
+                        <p class="info-desc">
+                            Feel free to reach out for internship opportunities, project collaborations, or just to say hi! I'm always open to discussing new software ideas and solutions.
+                        </p>
+                        
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span>Email</span>
+                                    <a href="mailto:mohanavel1436@gmail.com">mohanavel1436@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span>Phone</span>
+                                    <a href="tel:+919150111820">+91 9150111820</a>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="info-text">
+                                    <span>Location</span>
+                                    <span>Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://leetcode.com" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card glass-card reveal-fade delay-1">
+                        <form id="contact-form" autocomplete="off">
+                            <input type="hidden" name="access_key" value="6f7f5752-bf1f-4042-af69-e038821f65ce">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Message</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-glow w-100">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">Designed and Developed by Mohanavel V &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
